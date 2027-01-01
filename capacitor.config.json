@@ -1,0 +1,15 @@
+{
+  "appId": "com.jetuil.splittrip",
+  "appName": "SplitTrip",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "ios": {
+    "contentInset": "always",
+    "backgroundColor": "#0A141D"
+  },
+  "android": {
+    "backgroundColor": "#0A141D"
+  }
+}

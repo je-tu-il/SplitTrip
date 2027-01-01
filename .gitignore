@@ -1,0 +1,12 @@
+node_modules/
+www/
+ios/
+android/
+dist/
+*.ipa
+*.apk
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*

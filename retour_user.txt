@@ -1,0 +1,4 @@
+Projet classé dans 02_APPLICATIONS_MOBILES : SplitTrip (com.jetuil.splittrip).
+Cible : Application mobile native iPhone (iOS) et Samsung (Android) via Capacitor 7.
+Build automatisé iOS (.ipa) et Android (.apk) configuré dans .github/workflows/mobile.yml.
+Conformité App Store & Play Store : PrivacyInfo.xcprivacy, ITSAppUsesNonExemptEncryption=false, FR/EN natif, AdMob + IAP 3,99 € (Suppression Pubs + Voyages Illimités + Export PDF-1.4).
